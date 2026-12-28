@@ -47,6 +47,8 @@ INSTALLED_APPS = [
     'crispy_bootstrap4',
 ]
 
+ALLOWED_HOSTS = ['AndreWhi3.pythonanywhere.com', '127.0.0.1', 'localhost']
+
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
